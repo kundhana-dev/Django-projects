@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Medicine Dashboard</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #f4f8f7;
+        }
+
+        .header {
+            background-color: #168c7a;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            padding: 25px;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 20px;
+            width: 200px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        .card h3 {
+            color: #168c7a;
+        }
+
+        .card p {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        table {
+            width: 100%;
+            margin-top: 30px;
+            background-color: white;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 15px;
+            border-bottom: 1px solid #ddd;
+            text-align: left;
+        }
+
+        th {
+            background-color: #168c7a;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>💊 Medicine Dashboard</h1>
+        <p>Medicine Inventory Management</p>
+    </div>
+
+    <div class="container">
+
+        <h2>Overview</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Total Medicines</h3>
+                <p>120</p>
+            </div>
+
+            <div class="card">
+                <h3>Available</h3>
+                <p>95</p>
+            </div>
+
+            <div class="card">
+                <h3>Low Stock</h3>
+                <p>15</p>
+            </div>
+
+            <div class="card">
+                <h3>Expiring Soon</h3>
+                <p>10</p>
+            </div>
+
+        </div>
+
+        <h2>Medicine List</h2>
+
+        <table>
+
+            <tr>
+                <th>Medicine</th>
+                <th>Category</th>
+                <th>Stock</th>
+                <th>Expiry Date</th>
+            </tr>
+
+            <tr>
+                <td>Paracetamol</td>
+                <td>Tablet</td>
+                <td>50</td>
+                <td>12-2027</td>
+            </tr>
+
+            <tr>
+                <td>Amoxicillin</td>
+                <td>Capsule</td>
+                <td>20</td>
+                <td>06-2027</td>
+            </tr>
+
+            <tr>
+                <td>Cetirizine</td>
+                <td>Tablet</td>
+                <td>10</td>
+                <td>03-2027</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</body>
+</html>
